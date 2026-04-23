@@ -1,0 +1,14 @@
+{
+  "name": "lab2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Andrii Kvas",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^..."
+  }
+}
